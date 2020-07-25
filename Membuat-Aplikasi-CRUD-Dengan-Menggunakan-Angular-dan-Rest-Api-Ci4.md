@@ -8,4 +8,10 @@ A. Membuat Rest Api dengan CodeIgniter 4
    
    1. Menginstall terlebih dahulu CodeIgniter 4, https://codeigniter.com/en/download
 
-   2. 
+   2. Selanjutnya mempersiapkan Database dan Environment. 
+      
+      Untuk konfigurasi Environmentnya, saat pertama kali download pada Environmennya yang aktif adalah Production. Oleh karena itu, mengubah 
+      bagian Environmennya yang tadi nya Production menjadi **Development**. Dengan mengganti menjadi Development maka memudahkan saat memanajement 
+      developmentnya.
+
+
