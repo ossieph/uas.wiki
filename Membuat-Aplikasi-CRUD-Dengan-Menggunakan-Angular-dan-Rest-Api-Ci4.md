@@ -44,9 +44,13 @@ B. Membuat Tampilan Aplikasi
 
    3. Memasang template, pada projek dengan menggunakan material desain sebagai framework UI. Untuk mengintegrasikan MD dalam projek angular dengan menggunkan perintah "ng add @angukal/material.
 
-  4. Memasukkan modul komponen material ke dalam modul app.module.ts
+  4. Memasukkan modul komponen material ke dalam modul app.component.ts
 
-     ![3](https://user-images.githubusercontent.com/62318886/88458278-1da65b00-ceb7-11ea-93e7-42fd091c1f4e.PNG)
+     ![3](https://user-images.githubusercontent.com/62318886/88458345-9d342a00-ceb7-11ea-8cdb-5ea51d601e61.PNG)
+
+     ![4](https://user-images.githubusercontent.com/62318886/88458335-8988c380-ceb7-11ea-99f5-04b3b7e51ee0.PNG)
+
+     ![5](https://user-images.githubusercontent.com/62318886/88458337-8ab9f080-ceb7-11ea-8a7a-398c9759c10e.PNG)
 
   5. Kemudian membuat tampilan pada file app.component.html
 
