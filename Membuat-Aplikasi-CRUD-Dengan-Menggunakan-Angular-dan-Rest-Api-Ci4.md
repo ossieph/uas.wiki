@@ -15,3 +15,20 @@ A. Membuat Rest Api dengan CodeIgniter 4
       developmentnya.
 
 
+      Untuk konfigurasi Database, mengapus tanda # nya, kemudian mengganti mengisikan bagian database dengan nama "login" dan pada bagian password 
+      dikosongi, seperti gambar dibawah ini:
+
+   3. Membuat UsersModel.php pada folder App\Models
+
+
+
+   4. Membuat file baru didalam folder App\Controller dengan nama User.php. Pada bagian Controller ini terdapat fungsi Read, Create, Update, dan 
+      Delete.
+
+      
+
+     Gamabar dibawah ini merupakan testing index unser dengan Postman
+
+
+    
+
