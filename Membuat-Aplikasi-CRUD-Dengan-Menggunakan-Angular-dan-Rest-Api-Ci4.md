@@ -42,7 +42,7 @@ B. Membuat Tampilan Aplikasi
 
    2. Membuat projek angular dengan menggunakan perintah "ng new persediaan-barang".
 
-   3. Memasang template, pada projek dengan menggunakan material desain sebagai framework UI. Untuk mengintegrasikan MD dalam projek angular dengan menggunkan perintah "ng add @angukal/material.
+   3. Memasang template, pada projek dengan menggunakan material desain sebagai framework UI. Untuk mengintegrasikan MD dalam projek angular dengan menggunkan perintah "ng add @angular/material.
 
   4. Memasukkan modul komponen material ke dalam modul app.component.ts
 
@@ -61,3 +61,9 @@ B. Membuat Tampilan Aplikasi
      ![6](https://user-images.githubusercontent.com/62318886/88458452-585cc300-ceb8-11ea-9c54-50ba0afd8cd8.PNG)
 
      ![7](https://user-images.githubusercontent.com/62318886/88458454-5a268680-ceb8-11ea-8321-ff200071c262.PNG)    
+
+  7. Kemudian membuat komponen tambah alamat dengan menggunakan perintah "ng g c tambah-barang".
+
+  8. Saat komponen tambah-barang dibuat maka pada sistem angular otomatis akan muncul code import dari tambah-barang dan pada declaration akan muncul TambahBarangComponent.
+
+  9. Membuat tampilan dari tambah-barang, menambahkan code seperti gambar dibawah ini pada file tambah-alamat.html.
