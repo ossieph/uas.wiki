@@ -36,4 +36,6 @@ B. Membuat Tampilan Aplikasi
 
   4. Memasukkan modul komponen material ke dalam modul app.module.ts
 
-  5. 
+  5. Kemudian membuat tampilan pada file app.component.html
+
+  6. Memasukan code dibawah ini kedalam file app.component.ts
