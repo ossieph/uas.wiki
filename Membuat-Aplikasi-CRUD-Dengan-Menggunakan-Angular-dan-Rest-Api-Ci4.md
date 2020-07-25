@@ -30,4 +30,10 @@ B. Membuat Tampilan Aplikasi
 
    1. Melakukan Instalasi Angular terlebih dahulu.
 
-   2. 
+   2. Membuat projek angular dengan menggunakan perintah "ng new persediaan-barang".
+
+   3. Memasang template, pada projek dengan menggunakan material desain sebagai framework UI. Untuk mengintegrasikan MD dalam projek angular dengan menggunkan perintah "ng add @angukal/material.
+
+  4. Memasukkan modul komponen material ke dalam modul app.module.ts
+
+  5. 
