@@ -25,5 +25,9 @@ A. Membuat Rest Api dengan CodeIgniter 4
    4. Membuat file baru didalam folder App\Controller dengan nama User.php. Pada bagian Controller ini terdapat fungsi Read, Create, Update, dan 
       Delete.
 
-    
 
+B. Membuat Tampilan Aplikasi
+
+   1. Melakukan Instalasi Angular terlebih dahulu.
+
+   2. 
