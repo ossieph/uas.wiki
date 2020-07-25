@@ -23,7 +23,7 @@ A. Membuat Rest Api dengan CodeIgniter 4
 
    3. Membuat UsersModel.php pada folder App\Models
 
-
+      ![7](https://user-images.githubusercontent.com/62318886/88458179-66a9df80-ceb6-11ea-8536-318b4ec0ba7c.PNG)
 
    4. Membuat file baru didalam folder App\Controller dengan nama User.php. Pada bagian Controller ini terdapat fungsi Read, Create, Update, dan 
       Delete.
