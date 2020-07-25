@@ -14,9 +14,12 @@ A. Membuat Rest Api dengan CodeIgniter 4
       bagian Environmennya yang tadi nya Production menjadi **Development**. Dengan mengganti menjadi Development maka memudahkan saat memanajement 
       developmentnya.
 
+      ![2](https://user-images.githubusercontent.com/62318886/88452632-888d6d00-ce8a-11ea-89cd-7242da774e9e.PNG)
 
       Untuk konfigurasi Database, mengapus tanda # nya, kemudian mengganti mengisikan bagian database dengan nama "login" dan pada bagian password 
       dikosongi, seperti gambar dibawah ini:
+
+      ![1](https://user-images.githubusercontent.com/62318886/88452637-8f1be480-ce8a-11ea-9184-f22904a6a55e.PNG)
 
    3. Membuat UsersModel.php pada folder App\Models
 
