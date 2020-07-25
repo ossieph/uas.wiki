@@ -56,4 +56,8 @@ B. Membuat Tampilan Aplikasi
 
      ![2](https://user-images.githubusercontent.com/62318886/88458274-197a3d80-ceb7-11ea-837d-0c5ff33eb919.PNG)
 
-  6. Memasukan code dibawah ini kedalam file app.component.ts
+  6. Memasukan code dibawah ini kedalam file app.module.ts
+
+     ![6](https://user-images.githubusercontent.com/62318886/88458452-585cc300-ceb8-11ea-9c54-50ba0afd8cd8.PNG)
+
+     ![7](https://user-images.githubusercontent.com/62318886/88458454-5a268680-ceb8-11ea-8321-ff200071c262.PNG)    
