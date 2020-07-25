@@ -46,6 +46,10 @@ B. Membuat Tampilan Aplikasi
 
   4. Memasukkan modul komponen material ke dalam modul app.module.ts
 
+     ![3](https://user-images.githubusercontent.com/62318886/88458278-1da65b00-ceb7-11ea-93e7-42fd091c1f4e.PNG)
+
   5. Kemudian membuat tampilan pada file app.component.html
+
+     ![2](https://user-images.githubusercontent.com/62318886/88458274-197a3d80-ceb7-11ea-837d-0c5ff33eb919.PNG)
 
   6. Memasukan code dibawah ini kedalam file app.component.ts
