@@ -67,13 +67,13 @@ B. Membuat Tampilan Aplikasi
   8. Saat komponen detail-barang dibuat maka pada sistem angular otomatis akan muncul code import dari tambah-barang dan pada declaration akan 
      muncul DetailBarangComponent.
 
-  9. Membuat tampilan dari detail-barang, menambahkan code seperti gambar dibawah ini pada file tambah-alamat.html.
+  9. Membuat tampilan dari detail-barang, menambahkan code seperti gambar dibawah ini pada file detail-barang.html.
 
      ![8](https://user-images.githubusercontent.com/62318886/88471630-a532af00-cf35-11ea-9ce6-a51e784f56c9.PNG)
 
   10. Menambahkan kode dibawah ini didalam file detail-barang.component.ts. Dan menambahkan fungsi detailBarang() didalama app.component.ts
 
-     ![9](https://user-images.githubusercontent.com/62318886/88471631-a6fc7280-cf35-11ea-8362-ec363ede0540.PNG)
+      ![9](https://user-images.githubusercontent.com/62318886/88471684-3570f400-cf36-11ea-9195-3e85e9d89fd7.PNG)
 
   11. Selanjutnya, membuat tampilan dari dialog-konfirmasi.html seperti gambar dibawah ini.
 
