@@ -69,12 +69,26 @@ B. Membuat Tampilan Aplikasi
 
   9. Membuat tampilan dari detail-barang, menambahkan code seperti gambar dibawah ini pada file tambah-alamat.html.
 
+     ![8](https://user-images.githubusercontent.com/62318886/88471630-a532af00-cf35-11ea-9ce6-a51e784f56c9.PNG)
+
   10. Menambahkan kode dibawah ini didalam file detail-barang.component.ts. Dan menambahkan fungsi detailBarang() didalama app.component.ts
+
+     ![9](https://user-images.githubusercontent.com/62318886/88471631-a6fc7280-cf35-11ea-8362-ec363ede0540.PNG)
 
   11. Selanjutnya, membuat tampilan dari dialog-konfirmasi.html seperti gambar dibawah ini.
 
+      ![10](https://user-images.githubusercontent.com/62318886/88471624-9ea43780-cf35-11ea-8e4e-f581e3c83c03.PNG)
+
   12. Manambahkan kode dibawah ini pada file dialog.konfirmasi.html. Dan menambahkan fungsi dari dialogKonfirmasi() pada app.component.ts.
 
+      ![11](https://user-images.githubusercontent.com/62318886/88471627-a1069180-cf35-11ea-9d5a-2ada839fd0d8.PNG)
+
   13. Setelah itu, membuat tampilan daru tambah barang, seperti gambar dibawah ini pada file tambah-barang.html.
+ 
+      ![12](https://user-images.githubusercontent.com/62318886/88471628-a237be80-cf35-11ea-8968-0e880293ae92.PNG)
 
   14. Menambahkan kode dibawah ini di dalam tambah-barang.component.ts.Dan menambahkan fungsi dari tambahBarang() di file app.component.ts
+ 
+      ![13](https://user-images.githubusercontent.com/62318886/88471629-a368eb80-cf35-11ea-86cd-a833aa30b93d.PNG)
+
+      ![14](https://user-images.githubusercontent.com/62318886/88471636-aebc1700-cf35-11ea-8483-44dc986b10ee.PNG)
