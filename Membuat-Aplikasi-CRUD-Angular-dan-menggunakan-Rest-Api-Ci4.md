@@ -62,8 +62,19 @@ B. Membuat Tampilan Aplikasi
 
      ![7](https://user-images.githubusercontent.com/62318886/88458454-5a268680-ceb8-11ea-8321-ff200071c262.PNG)    
 
-  7. Kemudian membuat komponen tambah alamat dengan menggunakan perintah "ng g c tambah-barang".
+  7. Kemudian membuat komponen detail alamat dengan menggunakan perintah "ng g c detail-barang".
 
-  8. Saat komponen tambah-barang dibuat maka pada sistem angular otomatis akan muncul code import dari tambah-barang dan pada declaration akan muncul TambahBarangComponent.
+  8. Saat komponen detail-barang dibuat maka pada sistem angular otomatis akan muncul code import dari tambah-barang dan pada declaration akan 
+     muncul DetailBarangComponent.
 
-  9. Membuat tampilan dari tambah-barang, menambahkan code seperti gambar dibawah ini pada file tambah-alamat.html.
+  9. Membuat tampilan dari detail-barang, menambahkan code seperti gambar dibawah ini pada file tambah-alamat.html.
+
+  10. Menambahkan kode dibawah ini didalam file detail-barang.component.ts. Dan menambahkan fungsi detailBarang() didalama app.component.ts
+
+  11. Selanjutnya, membuat tampilan dari dialog-konfirmasi.html seperti gambar dibawah ini.
+
+  12. Manambahkan kode dibawah ini pada file dialog.konfirmasi.html. Dan menambahkan fungsi dari dialogKonfirmasi() pada app.component.ts.
+
+  13. Setelah itu, membuat tampilan daru tambah barang, seperti gambar dibawah ini pada file tambah-barang.html.
+
+  14. Menambahkan kode dibawah ini di dalam tambah-barang.component.ts.Dan menambahkan fungsi dari tambahBarang() di file app.component.ts
