@@ -92,3 +92,11 @@ B. Membuat Tampilan Aplikasi
       ![13](https://user-images.githubusercontent.com/62318886/88471629-a368eb80-cf35-11ea-86cd-a833aa30b93d.PNG)
 
       ![14](https://user-images.githubusercontent.com/62318886/88471636-aebc1700-cf35-11ea-8483-44dc986b10ee.PNG)
+
+   15. Membuat api.service.ts dengan menjalankan perintah "ng g service.ts melalui terminal. Dari menjalankan perintah tersebut menghasilkan dua file yaitu api.service.ts dan api.service.spec.ts.
+
+   16. Menambahkan kode berikut ini kedalam file api.service.ts
+
+   17. Untuk konfigurasi databasenya sudah dijalankan di atas.
+
+   18. Dan berikut merupakan hasilnya.
