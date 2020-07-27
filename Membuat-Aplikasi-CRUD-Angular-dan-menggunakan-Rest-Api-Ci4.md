@@ -122,4 +122,14 @@ B. Membuat Tampilan Aplikasi
        ![21](https://user-images.githubusercontent.com/62318886/88472506-c39ca880-cf3d-11ea-919d-63c8f7a7ccc2.PNG)
  
         ![22](https://user-images.githubusercontent.com/62318886/88472507-c5666c00-cf3d-11ea-9856-05d9f3ca7104.PNG)
+
+
+Permasalahan yang terdapat dalam pengerjaan projek:
+   
+   1. Dalam pembuatan rest api dengan codeigniter 4 pada bagian controllernya belum begitu paham.
+ 
+   2. Saat menghubungkan Login ke projek, terdapat eror yang belum bisa saya selesaikan. Saya sudah samakan script saya dengan yang diberikan Bapak 
+      Farid namun tetap eror.
+   
+   3. Saat membuat validasi di Angular.
  
