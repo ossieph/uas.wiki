@@ -46,6 +46,7 @@ B. Membuat Tampilan Aplikasi
 
   5. Membuat tampilan untuk login.
 
+     ![b1](https://user-images.githubusercontent.com/62318886/88558079-48c6b100-d055-11ea-965a-00d2d6956c31.PNG)
 
   4. Memasukkan modul komponen material ke dalam modul app.component.ts
 
@@ -106,6 +107,8 @@ B. Membuat Tampilan Aplikasi
 
    18. Dan berikut merupakan hasilnya.
  
+       ![b2](https://user-images.githubusercontent.com/62318886/88558065-4401fd00-d055-11ea-89db-edb0b1c63e2b.PNG)
+ 
        ![16](https://user-images.githubusercontent.com/62318886/88472500-ba134080-cf3d-11ea-985c-6c7223febcae.PNG)
 
        ![17](https://user-images.githubusercontent.com/62318886/88472502-bbdd0400-cf3d-11ea-8ded-de51ee6c4c6d.PNG)
@@ -114,9 +117,9 @@ B. Membuat Tampilan Aplikasi
 
        ![19](https://user-images.githubusercontent.com/62318886/88472504-c0092180-cf3d-11ea-953d-7463fdff2e5e.PNG)
 
-        ![20](https://user-images.githubusercontent.com/62318886/88472505-c26b7b80-cf3d-11ea-9edc-9cb8291d5361.PNG)
+       ![20](https://user-images.githubusercontent.com/62318886/88472505-c26b7b80-cf3d-11ea-9edc-9cb8291d5361.PNG)
 
-        ![21](https://user-images.githubusercontent.com/62318886/88472506-c39ca880-cf3d-11ea-919d-63c8f7a7ccc2.PNG)
+       ![21](https://user-images.githubusercontent.com/62318886/88472506-c39ca880-cf3d-11ea-919d-63c8f7a7ccc2.PNG)
  
         ![22](https://user-images.githubusercontent.com/62318886/88472507-c5666c00-cf3d-11ea-9856-05d9f3ca7104.PNG)
  
