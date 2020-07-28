@@ -134,4 +134,10 @@ Permasalahan yang terdapat dalam pengerjaan projek:
    3. Saat membuat validasi di Angular.
 
    4. Projek yang ini masih menggunakan rest api ci3, karena untuk menghubungkan projek ini dengan rest api ci4 belum bisa, terdapat eror.
+
+   5. Folder Projek ini dan Folder rest-api ci4 saya letakkan kedalam Folder UASTEKWEB, namun saat saya upload ke github, tidak bisa. Akhirnya saya 
+      upload masing - masing Folder ke dalam github yang berbeda. Folder Projek saya upload kedalam repository ini dan Folder Rest-api ci4 kedalam 
+      repository https://github.com/ossieph/ci4_restapi.git namun juga tidak bisa, ada pesan eror seperti gambar dibawah ini 
+     
+
  
