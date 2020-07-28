@@ -137,7 +137,9 @@ Permasalahan yang terdapat dalam pengerjaan projek:
 
    5. Folder rest-api4 tidak bisa di upload, ada eror seperti gambar dibawah ini 
       
-      ![index](https://user-images.githubusercontent.com/62318886/88664554-6ce2ca80-d107-11ea-85da-f8cc1118f539.jpg)
+      
+      
+      
      
 
  
