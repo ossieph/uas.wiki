@@ -132,4 +132,6 @@ Permasalahan yang terdapat dalam pengerjaan projek:
       Farid namun tetap eror.
    
    3. Saat membuat validasi di Angular.
+
+   4. Projek yang ini masih menggunakan rest api ci3, karena untuk menghubungkan projek ini dengan rest api ci4 belum bisa, terdapat eror.
  
