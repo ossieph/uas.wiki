@@ -44,7 +44,8 @@ A. Membuat Rest Api dengan CodeIgniter 4
 
    ![Capture4](https://user-images.githubusercontent.com/62318886/88675156-d74e3780-d114-11ea-9ed2-6f463a9f2f3c.PNG)
 
-    
+    ![Capture3](https://user-images.githubusercontent.com/62318886/88675312-02d12200-d115-11ea-8d2a-fce32d8ae356.PNG)
+
 B. Membuat Tampilan Aplikasi
 
    1. Melakukan Instalasi Angular terlebih dahulu.
