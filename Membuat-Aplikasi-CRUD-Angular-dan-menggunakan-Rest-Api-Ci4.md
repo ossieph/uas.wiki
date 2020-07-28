@@ -42,7 +42,7 @@ A. Membuat Rest Api dengan CodeIgniter 4
 
    ![Capture2](https://user-images.githubusercontent.com/62318886/88675027-b4bc1e80-d114-11ea-8c97-8e8336a8efbc.PNG)
 
-    ![Capture3](https://user-images.githubusercontent.com/62318886/88675107-ca314880-d114-11ea-8827-5fbfec0373e3.PNG)
+   ![Capture4](https://user-images.githubusercontent.com/62318886/88675156-d74e3780-d114-11ea-9ed2-6f463a9f2f3c.PNG)
 
     
 B. Membuat Tampilan Aplikasi
